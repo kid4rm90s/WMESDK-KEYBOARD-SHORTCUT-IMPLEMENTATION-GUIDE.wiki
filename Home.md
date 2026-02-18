@@ -1,4 +1,4 @@
-# WME SDK Keyboard Shortcuts - Implementation Guidelines
+# WME SDK Persistent Keyboard Shortcuts - Implementation Guidelines
 
 ## Overview
 
